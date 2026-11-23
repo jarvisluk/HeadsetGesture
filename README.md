@@ -6,6 +6,8 @@
 
 Turn the buttons on a wired or USB-C headset into programmable inputs on macOS. Headset Gesture takes exclusive control of the headset's Play/Pause and volume buttons and maps single, double and triple taps and long presses to keys, shortcuts, media keys, Shortcuts or shell commands.
 
+<img src="Resources/Brand/Cover.png" alt="Headset Gesture dashboard: live input monitor on the left, a gesture and key mapping list on the right">
+
 ## Features
 
 - Map **single tap**, **double tap**, **triple tap** and **long press** independently, with a separate set for **Volume Up** and **Volume Down** on headsets that report them.
