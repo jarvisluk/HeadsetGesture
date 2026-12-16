@@ -1,10 +1,15 @@
-# Headset Gesture
+# Headset Gesture — Programmable Wired & USB-C Headset Buttons for macOS
 
 **English** · [简体中文](README.zh-CN.md)
 
-<img src="Resources/Brand/AppIcon.png" alt="Headset Gesture icon" width="160">
+[![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](https://github.com/jarvisluk/HeadsetGesture/releases)
+[![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](Package.swift)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![GitHub Release](https://img.shields.io/github/v/release/jarvisluk/HeadsetGesture?label=Release)](https://github.com/jarvisluk/HeadsetGesture/releases)
 
-Turn the buttons on a wired or USB-C headset into programmable inputs on macOS. Headset Gesture takes exclusive control of the headset's Play/Pause and volume buttons and maps single, double and triple taps and long presses to keys, shortcuts, media keys, Shortcuts or shell commands.
+<img src="Resources/Brand/AppIcon.png" alt="Headset Gesture macOS app icon" width="160">
+
+Turn the inline buttons on Apple EarPods or any wired 3.5mm & USB-C headset into programmable inputs on macOS. Headset Gesture takes exclusive HID control of your headset's Play/Pause and volume buttons and remaps single, double, and triple taps plus long presses to custom keyboard shortcuts, virtual keys, macOS media keys, Apple Shortcuts, or shell commands (including AppleScript via `osascript`).
 
 <img src="Resources/Brand/Cover.png" alt="Headset Gesture dashboard: live input monitor on the left, a gesture and key mapping list on the right">
 
@@ -18,10 +23,17 @@ Turn the buttons on a wired or USB-C headset into programmable inputs on macOS. 
 - Menu bar control panel; the Dock icon can be hidden, and the app can launch at login.
 - Everything runs locally. See [PRIVACY.md](PRIVACY.md).
 
+## Common use cases
+
+- **Voice dictation & push-to-talk**: Map double tap or long press on Apple EarPods or a USB-C headset to `F13`–`F20` or modifier keys to trigger dictation tools or push-to-talk.
+- **Hands-free call controls**: Bind inline Play/Pause or volume button gestures to custom keyboard shortcuts for muting/unmuting in Zoom, Google Meet, Slack, or Discord.
+- **macOS media keys & playback**: Customize Play/Pause, Next/Previous track, Volume, and Mute without affecting your keyboard's media keys.
+- **One-click automation**: Run macOS Shortcuts, shell commands, or AppleScript (`osascript`) directly from a wired 3.5mm or USB-C headset remote.
+
 ## Requirements
 
 - macOS 13 Ventura or later, Apple silicon or Intel.
-- A wired headset with an inline button, plugged into the Mac's headphone jack (it appears to macOS as an HID device named `Headset`), or a USB-C headset with inline buttons. USB devices are only taken over when they also provide a USB Audio interface, so keyboards and receivers with media keys are left alone.
+- Apple EarPods or any wired 3.5mm headset with an inline button plugged into the Mac's headphone jack (exposed to macOS as an HID device named `Headset`), or a USB-C headset with inline buttons. USB devices are only taken over when they also provide a USB Audio interface, so keyboards and receivers with media keys are left alone.
 
 ## Install
 

@@ -1,10 +1,15 @@
-# Headset Gesture
+# Headset Gesture — macOS 有线与 USB-C 耳机线控按键自定义工具
 
 [English](README.md) · **简体中文**
 
-<img src="Resources/Brand/AppIcon.png" alt="Headset Gesture 图标" width="160">
+[![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](https://github.com/jarvisluk/HeadsetGesture/releases)
+[![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](Package.swift)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![GitHub Release](https://img.shields.io/github/v/release/jarvisluk/HeadsetGesture?label=Release)](https://github.com/jarvisluk/HeadsetGesture/releases)
 
-把有线耳机或 USB-C 耳机上的线控按键变成 macOS 上可自定义的输入。Headset Gesture 会独占耳机的播放/暂停键和音量键，把单击、双击、三击和长按分别映射为按键、快捷键、媒体键、快捷指令或 Shell 命令。
+<img src="Resources/Brand/AppIcon.png" alt="Headset Gesture macOS 应用图标" width="160">
+
+把 Apple EarPods 或任意 3.5mm 有线耳机、USB-C 耳机上的线控按键变成 macOS 上可编程的自定义输入。Headset Gesture 会独占接管耳机的播放/暂停键和音量键，将单击、双击、三击和长按分别映射为自定义键盘快捷键、虚拟按键、macOS 媒体键、Apple 快捷指令，或 Shell 命令（可通过 `osascript` 运行 AppleScript）。
 
 <img src="Resources/Brand/Cover.png" alt="Headset Gesture 控制面板：左侧实时输入监视，右侧手势与按键映射列表">
 
@@ -18,10 +23,17 @@
 - 菜单栏控制面板；Dock 图标可以隐藏，也可以登录时自动打开。
 - 全部在本机处理，见 [PRIVACY.md](PRIVACY.md)。
 
+## 常见使用场景
+
+- **语音听写与按键通话（Push-to-Talk）**：将 Apple EarPods 或 USB-C 耳机的双击、长按映射为 `F13`–`F20` 或修饰键，随时触发语音听写工具或按键说话。
+- **会议免提控制**：将线控播放/暂停键或音量键手势绑定为自定义键盘快捷键，在 Zoom、Google Meet、Slack 或 Discord 中一键静音/取消静音。
+- **macOS 媒体键与播放控制**：自由定制播放/暂停、切歌、音量与静音，同时不影响键盘本身的媒体键。
+- **一键自动化**：直接通过 3.5mm 有线耳机或 USB-C 耳机线控触发 macOS 快捷指令、Shell 命令或 AppleScript（`osascript`）。
+
 ## 系统要求
 
 - macOS 13 Ventura 或更新版本，Apple 芯片或 Intel 均可。
-- 带线控按键的有线耳机，插在 Mac 的耳机孔上（在 macOS 中显示为名为 `Headset` 的 HID 设备）；或带线控按键的 USB-C 耳机。USB 设备只有同时带 USB 音频接口时才会被接管，键盘和接收器上的媒体键不受影响。
+- Apple EarPods 或任意带线控按键的 3.5mm 有线耳机（插在 Mac 耳机孔上，在 macOS 中显示为名为 `Headset` 的 HID 设备），或带线控按键的 USB-C 耳机。USB 设备只有同时带 USB 音频接口时才会被接管，键盘和接收器上的媒体键不受影响。
 
 ## 安装
 
