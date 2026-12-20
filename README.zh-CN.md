@@ -4,7 +4,7 @@
 
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](https://github.com/jarvisluk/HeadsetGesture/releases)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](Package.swift)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT-NC (禁止商用)](https://img.shields.io/badge/License-MIT--NC%20(Non--Commercial)-blue.svg)](LICENSE)
 [![GitHub Release](https://img.shields.io/github/v/release/jarvisluk/HeadsetGesture?label=Release)](https://github.com/jarvisluk/HeadsetGesture/releases)
 
 <img src="Resources/Brand/AppIcon.png" alt="Headset Gesture macOS 应用图标" width="160">
@@ -97,4 +97,4 @@ App 和 zip 输出到 `dist/`。构建脚本会使用钥匙串中第一个 Devel
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 Jarvis Luk
+[MIT-NC（禁止商用）](LICENSE) © 2026 Jarvis Luk
